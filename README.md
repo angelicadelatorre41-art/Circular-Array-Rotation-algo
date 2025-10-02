@@ -1,1 +1,1 @@
-# Circular-Array-Rotation-algo
+# Circular-Array-Rotation-algo This program performs a circular array rotation. It rotates the array a to the right by k positions, then answers each query by returning the value at the specified index in the rotated array.
